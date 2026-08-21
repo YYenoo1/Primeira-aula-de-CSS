@@ -1,0 +1,77 @@
+/*comentario*/
+/*Seletor de TAG*/
+/* Ctlr+; comentario */
+body{
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    background-color: #f2f2f2;
+}   
+h1{
+    color: white;
+    text-align: center;
+}
+p{
+    font-size: 16px;
+}
+h2{
+    color: red;
+}
+/* seletor por ID */
+#cabecalho{
+    background-color: black;
+    padding: 30px;
+    color: rgb(255,255,255);
+    text-align: center;
+}
+#rodape{
+    background-color: black;
+    color: red;
+    text-align: center;
+    padding: 20px; 
+    margin-top: 100px;
+}
+.caixa{
+    background-color: white;
+    width: 600px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+}
+.destaque{
+    color: red;
+    font-weight: bold;
+    font-size: 18px;
+    background-color: black;
+    padding: 10px;
+}
+.caixa-importante{
+    border: 3px solid red;
+}
+.quadrado{
+    width: 150px;
+    height: 100px;
+    background-color: #FC0FC0;
+    color: white;
+    border: 2px solid #1f4e79;
+    padding: 10px;
+    margin: 20px;
+}
+.box-model{
+    width: 300px;
+    padding: 30px;
+    border: 5px solid #BDB76B;
+    margin: 30px;
+    background-color: #fdebd0;
+}
+.card{
+    background-color: #eaf2f8;
+    width: 200px;
+    border: 1px solid #676767;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px;
+}
+.card h3{
+    color: #1f4e79;
+}
